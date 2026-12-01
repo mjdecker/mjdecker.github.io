@@ -26,7 +26,7 @@ layout: markdown
 	* Amount Calculation Refactorings
 		1. From `Customer::statement()`, extract method `amountFor()` for determining the amounts of each line (a comment identifies associated code). Do not rename variables
 		2. The variable name `each` which was taken from statement() has now become the parameter for `amountFor()` and is poorly named. Rename the parameter to `aRental`
-		3. `amountFor()`` uses information from `Rental`, but not `Customer`. Perform Move Method from `Customer` to `Rental`. Name the new method `getCharge()`
+		3. `amountFor()` uses information from `Rental`, but not `Customer`. Perform Move Method from `Customer` to `Rental`. Name the new method `getCharge()`
 		4. Now `thisAmount` (in `statement()` is a temp that is set once and never changed, Replace Temp with Query
 		5. The loop in `statement()` is computing multiple things here. `totalAmount` is a temp that belongs to one of the calculations. Replace Temp With Query: `totalAmount` with a method `getTotalCharge()` that computes the total cost. This will promotes reuse
 	* Frequent Renter Point Refactorings
