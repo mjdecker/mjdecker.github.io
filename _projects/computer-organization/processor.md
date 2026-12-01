@@ -29,7 +29,7 @@ layout: markdown
 |3-bits|2-bits|2-bits|2-bits|
 
 * and   dr lr rr - opcode: 000
-	* $$dr = lr & rr$$
+	* $$dr = lr \& rr$$
 * or    dr lr rr - opcode: 001
 	* $$dr = lr | rr$$
 * add   dr lr rr - opcode: 010
