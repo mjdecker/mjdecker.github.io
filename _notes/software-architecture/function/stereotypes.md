@@ -217,11 +217,11 @@ layout: notes
 |------------|-------------|
 | *constructor* | Creates an object |
 | *copy-constructor* | Creates an object |
-| *destructor* | Destoyes an object |
+| *destructor* | Destoys an object |
 | *factory* | Object creation method |
 
 # Creational::factory
-> Object creation method with the object returned to to the client
+> Object creation method with the object returned to the client
 
 # Creational::factory - C++
 <script src="https://gist.github.com/mjdecker/90d821299d8fb426a4add92699aa3245.js?file=factory.cpp"></script>
