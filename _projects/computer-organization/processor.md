@@ -23,9 +23,8 @@ layout: markdown
 ## Instruction Set
 * Format:
 
-|      |      |      |      |
-|:----:|:----:|:----:|:----:|
 |opcode|  dr  |  lr  |  rr  |
+|:----:|:----:|:----:|:----:|
 |3-bits|2-bits|2-bits|2-bits|
 
 * and   dr lr rr - opcode: 000
